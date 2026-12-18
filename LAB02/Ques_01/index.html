@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Form</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="login-card">
+    <h1>Login</h1>
+
+    <form>
+      <label for="username">Username</label>
+      <div class="input-box">
+        <i class="fa fa-user"></i>
+        <input type="text" id="username" placeholder="Type your username" required>
+      </div>
+
+      <label for="password">Password</label>
+      <div class="input-box">
+        <i class="fa fa-lock"></i>
+        <input type="password" id="password" placeholder="Type your password" required>
+      </div>
+
+      <a class="forgot" href="#">Forgot password?</a>
+      <button type="submit" class="login-button">LOGIN</button>
+    </form>
+
+    <p class="signup-text">Or Sign Up Using</p>
+    <div class="social-icons">
+      <a href="#" aria-label="Facebook"><i class="fa fa-facebook"></i></a>
+      <a href="#" aria-label="Twitter"><i class="fa fa-twitter"></i></a>
+      <a href="#" aria-label="Google"><i class="fa fa-google"></i></a>
+    </div>
+
+    <p class="bottom-text">Or Sign Up Using</p>
+    <a class="signup-link" href="#">SIGN UP</a>
+  </div>
+</body>
+</html>
