@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="form-container">
+    <div class="form-heading">
+      <h1>Create Account</h1>
+    </div>
+
+    <form class="account-form">
+      <div class="form-grid">
+        <div class="field">
+          <label for="first-name">First name *</label>
+          <input type="text" id="first-name" placeholder="enter your first name" required>
+        </div>
+
+        <div class="field">
+          <label for="last-name">Last name</label>
+          <input type="text" id="last-name" placeholder="enter your last name">
+        </div>
+
+        <div class="field full">
+          <label for="email">Email *</label>
+          <input type="email" id="email" placeholder="enter your email" required>
+        </div>
+
+        <div class="field">
+          <label for="password">Password *</label>
+          <input type="password" id="password" placeholder="enter your password" required>
+        </div>
+
+        <div class="field">
+          <label for="confirm-password">Confirm Password *</label>
+          <input type="password" id="confirm-password" placeholder="enter your password again" required>
+        </div>
+
+        <div class="field">
+          <span class="field-label">Gender:</span>
+          <div class="choice-row">
+            <label class="choice"><input type="radio" name="gender" value="Male"> Male</label>
+            <label class="choice"><input type="radio" name="gender" value="Female"> Female</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="field-label">Hobbies</span>
+          <div class="choice-row hobbies">
+            <label class="choice"><input type="checkbox" name="hobbies" value="Music"> Music</label>
+            <label class="choice"><input type="checkbox" name="hobbies" value="Sports"> Sports</label>
+            <label class="choice"><input type="checkbox" name="hobbies" value="Travel"> Travel</label>
+            <label class="choice"><input type="checkbox" name="hobbies" value="Movies"> Movies</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="source">Source of Income</label>
+          <select id="source" name="source">
+            <option>Employed</option>
+            <option>Self-employed</option>
+            <option>Business</option>
+            <option>Student</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="income">Income</label>
+          <div class="range-row">
+            <input type="range" id="income" min="0" max="100" value="20">
+            <output id="income-value">20K</output>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="picture">Upload Profile Picture</label>
+          <input class="file-input" type="file" id="picture" accept="image/*">
+        </div>
+
+        <div class="field">
+          <label for="age">Age</label>
+          <input type="number" id="age" value="18" min="1">
+        </div>
+
+        <div class="field full">
+          <label for="bio">Bio</label>
+          <textarea id="bio" rows="5"></textarea>
+        </div>
+      </div>
+
+      <div class="form-footer">
+        <button type="submit">Create</button>
+      </div>
+    </form>
+  </div>
+
+  <script>
+    const income = document.getElementById('income');
+    const incomeValue = document.getElementById('income-value');
+
+    income.addEventListener('input', function () {
+      incomeValue.textContent = this.value + 'K';
+    });
+  </script>
+</body>
+</html>
